@@ -1,0 +1,20 @@
+1 - le compteur avec ecrit 183 en haut a droite tu l'enleve
+
+2 - je veux changer le nom de la musique you are gaay en gfdjiohjfdiogjfdio pour l'instant
+
+3 - quand je vais sur le site la premiere fois le truc qui force les gens a cliquer je veux changer le texte en clique ou je t'encule et en plus il ne marche qu'une fois apres il ne marche plus et il ne s'affiche plus 
+
+4 - j'ai dl tout les lien des image et des video car il ne faudrais pas quelle sautent et quelle ne marche plus les image garderon leur nom et leur extantions pour que tu puisse t'y retrouvé
+
+5 - tout les fichier qui sont pas du code tu va les deplacé vers un dossier src a la racine ce dossier va contenir des dossier comme img ou il y aura les image audio ou il y aura les fichier audio video la ou il y aura les fichier video etc
+
+6 - je veux que le lien cliquable.md devienne une config et que on puisse modifier les lien en temps reel sauf ceux qui vont etre replacé par des fichier dans src biensur 
+
+7 - je veux aussi que pour cette partie "<div class="box-style discord-box">
+                <div class="discord-content">
+                    <div class="discord-avatar-placeholder"></div>
+                    <div class="discord-info">
+                        <p class="discord-loading">Loading</p>
+                    </div>
+                </div>
+            </div>" il y ai un bot discord qui va servire a recupere la bio de cette id 1279190395883880499 qui sera dans le fichier config-bot ou il y aura le token aussi il va servire a recuperer le nom d'affichage du profile la photo de profile le server tag mais aussi le status comme par example inactif, en ligne ou encore ne pas deranger ou meme hors ligne cette affichage s'actualisera en temps reel par rapport a discord

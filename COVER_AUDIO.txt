@@ -1,0 +1,9 @@
+NOM DU FICHIER POUR LA COVER AUDIO
+===================================
+
+Le nom du fichier à placer dans src/img/ est :
+
+6b923ff7-e132-4751-883f-a81d09453950.webp
+
+Placez ce fichier dans : src/img/6b923ff7-e132-4751-883f-a81d09453950.webp
+

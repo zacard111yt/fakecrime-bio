@@ -1,0 +1,18 @@
+1 - ya un effet bizzare sur le "<div class="box-style discord-box">
+                <div class="discord-content">
+                    <div class="discord-avatar-placeholder" style="background-image: url(&quot;https://cdn.discordapp.com/avatars/1279190395883880499/2f41ad499f00362c48e8b6602f308284.webp?size=256&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="discord-info">
+                    <p class="discord-name">N0T1M€</p>
+                    <div class="discord-status">
+                        <div class="status-indicator" style="background-color: #faa61a"></div>
+                        <p class="discord-status-text">Inactif</p>
+                    </div>
+                    <p class="discord-bio">Aucune bio</p>
+                </div>
+                </div>
+            </div>" sa fait des sintillement doucement genre gris c'est nul enleve sa
+2 - ya pas la cover de la musique je doit mettre quoi comme nom de fichier dans src/img
+3 - fait moi un code qui start tout les js en meme temps genre avec pm2 si possible sachant que je n'ai pas pm2 tu va devoir me passé les commande a faire pour l'installé 
+4 - le port 3000 ne peux pas etre utilisé il faut un port qui est pour sure pas utilisé dans un vps sous debian 12 utilise un port de con genre 27849 ou des truc comme sa
+5 - fait un delay aléatoire sur le bot pour pas que je me fasse rate limit par discord pour avoir un vrai aléatoire prend une api de meteo et applique lui un effet aleatoire avec le timestamp actuel pour que se soit vraiment jamais pareil je veux que le delay soit entre 10 et 15 seccondes
+6 - si je n'actualise pas la page les info ne se mettent pas a jours moi je veux que si. si c'est possible bien evidament

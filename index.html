@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+    <meta name="theme-color" content="#9f0000"/>
+    <title>N0T1M€'ᴸᴬᴾ</title>
+    <meta name="description" content="Are You gay ?"/>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Écran de révélation -->
+    <button type="button" class="reveal-screen-blur" id="revealScreen">
+        <div class="reveal-text">clique ou je t'encule</div>
+    </button>
+
+    <!-- Overlay de bruit -->
+    <div class="noise-overlay"></div>
+
+    <!-- Vidéo de fond -->
+    <video loop muted playsinline class="background-video" id="bgVideo">
+        <source src="src/video/background.mp4" type="video/mp4">
+    </video>
+
+    <!-- Fond coloré -->
+    <div class="background-color"></div>
+
+    <!-- Contenu principal -->
+    <main id="mainContent" class="hidden">
+        <div class="container">
+            <!-- Box principale -->
+            <div class="box-style">
+                <!-- Banner -->
+                <div class="banner-container">
+                    <img alt="Banner" draggable="false" loading="lazy" class="banner-image" src="src/img/d3e72fc6-e1cc-427b-b45c-e99675543bb1.jpg" id="link-1"/>
+                </div>
+
+                <!-- Contenu avec avatar -->
+                <div class="content-section">
+                    <div class="avatar-container">
+                        <div class="avatar-wrapper">
+                            <img alt="Avatar" draggable="false" loading="lazy" class="avatar-image" src="src/img/d2721efd-edb8-4360-8bf4-c5da7fe7ed43.webp" id="link-2"/>
+                            <span class="avatar-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="24" height="24">
+                                    <image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDcuMi1jMDAwIDc5LjU2NmViYzViNCwgMjAyMi8wNS8wOS0wODoyNTo1NSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIzLjQgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjgxNTdBNTE4MEY2MTExRUU4ODZCRUEyQjgwRjRFRkJBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjgxNTdBNTE5MEY2MTExRUU4ODZCRUEyQjgwRjRFRkJBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6ODE1N0E1MTYwRjYxMTFFRTg4NkJFQTJCODBGNEVGQkEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6ODE1N0E1MTcwRjYxMTFFRTg4NkJFQTJCODBGNEVGQkEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6zgI8PAAAQXElEQVR42uxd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"></image>
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Nom d'utilisateur -->
+                    <div class="username-section">
+                        <h1 class="username">ToDrift91</h1>
+                        
+                        <!-- Badge L.A.P -->
+                        <div class="badge-container">
+                            <div class="badge-item">
+                                <button type="button" class="badge-button">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="17" height="17">
+                                        <path d="M172.3 235.4a144 144 0 0 1-108 2c-6.4-2.7-6.9-4.7-2.2-9.7 8-8.6 16.1-17 24.8-26.2-3.6-2-7.5-4.4-11.8-6.3-4-1.8-4.7-3.7-2.5-10l-4-.4c-6.2-1.4-9.3-1.3-7.6-9 .3-1.3-1.6-3.9-3.1-4.6-6.6-3.2-7.8-4.3-4.8-11 4.1-9 2.7-16-4-22.9-2.8-2.8-4.8-6.4-7-9.7-4-5.5-7-11.2-6.4-18.4.2-2.6-.6-5.2-.9-7.8l-1.6-.2-1.6 8-1.6.1q0-5.1-.4-10.2c-.2-1.7-.8-3.4-1.6-6 4-5.3 9-11.7 13.7-18.3C52 60 67 50.5 81.7 40.8a291 291 0 0 0 18.4-13 29 29 0 0 1 24.5-5.4l4 .8c.8-6.3-2.1-13.6 4.3-17.7 3.1-1.9 7.7-1.4 12.1-2l-.6 2c-9 2-12.8 9.8-8.6 18.5.7 1.4 3 3 4.3 2.9 8.2-.6 15 2.7 21.5 6.8 7.4 4.7 14.4 10.4 23.7 11 .7 0 1.2.8 2.4 1.8l-5.3 2 6 3.1-5.8 2.9 7.4 15.4c3.6 7.5 6.5 15.5 4.4 23.6-1.5 6-2.9 11.7-2 17.6 1.7 11.7 0 23.2-2.6 34.5-2 8.1-5.6 15.2-14.7 18-3.5 1-5 4.2-2.7 8 2.4 3.7 4 8.2 9.8 7.8q.7 0 1.3.5c9 8.2 20.8 8 31.4 11.4 3 1 5.9 2.9 9.5 4.7a138 138 0 0 1-52.1 39.4"></path>
+                                    </svg>
+                                </button>
+                                <div class="tooltip">L.A.P</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="tags-container">
+                        <span class="tag">ᴸᴬᴾ</span>
+                    </div>
+
+                    <!-- Liens -->
+                    <div class="links-container">
+                        <a href="https://discord.com/channels/@me/1222708972054642698" target="_blank" class="link-item" id="link-3">
+                            <div class="link-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                                    <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"></path>
+                                </svg>
+                            </div>
+                            <div class="tooltip">Add me</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box Discord (placeholder) -->
+            <div class="box-style discord-box">
+                <div class="discord-content">
+                    <div class="discord-avatar-placeholder"></div>
+                    <div class="discord-info">
+                        <p class="discord-loading">Loading</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box Spotify -->
+            <div class="box-style spotify-box">
+                <iframe title="Spotify" class="spotify-embed" src="https://open.spotify.com/embed/track/0rozL9CtHjmm1QlF3Qr89S" height="80" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" id="link-4"></iframe>
+            </div>
+
+            <!-- Lecteur audio personnalisé -->
+            <div class="box-style audio-box">
+                <div class="audio-player">
+                    <img alt="Cover" draggable="false" loading="lazy" class="audio-cover" src="src/img/6b923ff7-e132-4751-883f-a81d09453950.webp" id="link-5"/>
+                    <div class="audio-controls">
+                        <div class="audio-info">
+                            <div class="audio-title">Toutes des putes</div>
+                        </div>
+                        <div class="audio-progress-section">
+                            <div class="audio-time" id="currentTime">00:00</div>
+                            <div class="audio-progress-container" id="progressContainer">
+                                <div class="audio-progress-bar">
+                                    <div class="audio-progress-filled" id="progressFilled"></div>
+                                    <div class="audio-progress-indicator" id="progressIndicator"></div>
+                                </div>
+                            </div>
+                            <div class="audio-time" id="totalTime">00:00</div>
+                        </div>
+                        <div class="audio-buttons">
+                            <button class="audio-btn play-pause-btn" id="playPauseBtn">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                                    <path d="M21.4 9.4a3 3 0 0 1 0 5.2l-12.8 7C6.6 22.7 4 21.3 4 19V5c0-2.3 2.5-3.7 4.6-2.6z"></path>
+                                </svg>
+                            </button>
+                            <div class="volume-control">
+                                <button class="audio-btn volume-btn" id="volumeBtn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path>
+                                    </svg>
+                                </button>
+                                <div class="volume-bar-container" id="volumeContainer">
+                                    <div class="volume-bar">
+                                        <div class="volume-filled" id="volumeFilled"></div>
+                                        <div class="volume-indicator" id="volumeIndicator"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Audio élément -->
+    <audio id="audioPlayer" loop preload="auto">
+        <source src="src/audio/music.flac" type="audio/flac">
+        <source src="src/audio/music.flac" type="audio/x-flac">
+        <source src="src/audio/music.wav" type="audio/wav">
+        <source src="src/audio/music.wav" type="audio/wave">
+        <source src="src/audio/music.mp3" type="audio/mpeg">
+        <source src="src/audio/music.ogg" type="audio/ogg">
+    </audio>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

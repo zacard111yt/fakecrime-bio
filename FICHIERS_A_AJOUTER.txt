@@ -1,0 +1,32 @@
+FICHIERS MULTIMÉDIAS À AJOUTER
+================================
+
+Pour que le site fonctionne complètement, vous devez ajouter les fichiers suivants dans ce dossier :
+
+1. background.mp4
+   - Vidéo de fond qui sera affichée en arrière-plan
+   - Format recommandé : MP4 (H.264)
+   - Résolution recommandée : 1920x1080 ou supérieure
+   - Taille : Essayez de garder sous 10-20 MB pour un chargement rapide
+
+2. music.flac OU music.wav
+   - Fichier audio qui sera joué automatiquement après le clic
+   - Format recommandé : FLAC (qualité lossless) ou WAV (qualité lossless)
+   - FLAC : Meilleure compression sans perte de qualité
+   - WAV : Format non compressé, qualité maximale mais plus lourd
+   - Taille : FLAC généralement 30-50% plus petit que WAV pour la même qualité
+
+ALTERNATIVES POUR LA MUSIQUE (fallback) :
+- music.mp3 (format MP3 - compression avec perte)
+- music.ogg (format OGG Vorbis - alternative)
+
+Le lecteur essaiera automatiquement ces formats dans l'ordre : FLAC, WAV, MP3, OGG
+
+INSTRUCTIONS :
+1. Renommez votre fichier vidéo en "background.mp4"
+2. Renommez votre fichier audio en "music.flac" (recommandé) ou "music.wav"
+3. Placez-les dans ce même dossier que index.html
+4. Ouvrez index.html dans votre navigateur
+
+NOTE : Les navigateurs modernes (Chrome, Firefox, Edge, Safari) supportent FLAC et WAV.
+
