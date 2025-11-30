@@ -1,0 +1,18 @@
+[Unit]
+Description=FakeCrime Bio - Discord Bot and Web Server
+After=network.target
+
+[Service]
+Type=forking
+User=YOUR_USERNAME
+WorkingDirectory=/var/bot/fakecrime-bio
+ExecStart=/usr/bin/pm2 start ecosystem.config.js --no-daemon
+Environment="NODE_ENV=production"
+ExecReload=/usr/bin/pm2 reload fakecrime-bio
+ExecStop=/usr/bin/pm2 stop fakecrime-bio
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+
